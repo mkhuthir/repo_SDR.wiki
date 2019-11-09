@@ -1,4 +1,4 @@
-# The industrial, scientific and medical (ISM) radio bands
+The industrial, scientific and medical (ISM) radio bands
 
 
 | From | To | Center frequency | Bandwidth |
