@@ -1,9 +1,9 @@
 # The industrial, scientific and medical (ISM) radio bands
 
 
-| Frequency range | Center frequency | Bandwidth |
-| --- | --- | --- |
-| 6.765 MHz | 6.795 MHz	6.78 MHz | 30 kHz
+| From | To | Center frequency | Bandwidth |
+| --- | --- | --- | --- |
+| 6.765 MHz | 6.795 MHz | 6.78 MHz | 30 kHz
 | 13.553 MHz | 13.567 MHz | 13.56 MHz | 14 kHz
 | 26.957 MHz | 27.283 MHz | 27.12 MHz | 326 kHz
 | 40.66 MHz | 40.7 MHz | 40.68 MHz | 40 kHz
