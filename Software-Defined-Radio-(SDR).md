@@ -1,7 +1,9 @@
-##  Tools and Info
+## Hardware
 
-### GNU Radio
-### HackRF One
-### GQRX
-### RFCAT
+##  Tools
+
+1. GNU Radio
+2. HackRF One
+3. GQRX
+4. RFCAT
 
